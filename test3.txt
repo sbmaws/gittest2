@@ -1,4 +1,2 @@
 Hello this is git test3
-
-
-welcome to devops
+Added new lines
