@@ -1,2 +1,0 @@
-Hello this is git test3
-Added new lines
